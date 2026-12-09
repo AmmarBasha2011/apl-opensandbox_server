@@ -1,20 +1,20 @@
 {
-  "name": "opensandbox_server",
-  "package": "opensandbox-server",
-  "version": "1.0.0",
-  "title": "مكتبة opensandbox_server — مكتبة opensandbox_server للغة APL للغة APL",
-  "description": "مكتبة opensandbox_server للغة APL. كلمات عربية للغة APL تلف حزمة opensandbox_server.",
-  "entry": "opensandbox_server_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "opensandbox-server"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "opensandbox_server"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-opensandbox_server"
+ "name": "opensandbox_server",
+ "package": "opensandbox-server",
+ "version": "1.0.0",
+ "title": "مكتبة opensandbox_server للغة APL",
+ "description": "مكتبة opensandbox_server للغة APL. كلمات عربية للغة APL تلف حزمة opensandbox_server.",
+ "entry": "opensandbox_server_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "opensandbox-server"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "opensandbox_server"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-opensandbox_server"
 }
